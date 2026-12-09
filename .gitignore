@@ -1,0 +1,19 @@
+﻿# Données brutes et base SQLite locale
+data/
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache Python et environnements
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Fichiers temporaires / éditeur
+.DS_Store
+Thumbs.db
